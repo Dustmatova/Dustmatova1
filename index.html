@@ -1,0 +1,112 @@
+<!DOCTYPEdoctype html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мой веб-проект</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            margin: 0;
+            font-family: sans-serif;
+            background-color: #f0f2f5;
+            color: #202830;
+        }
+        header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 20px 40px;
+            background-color: #202830;
+        }
+        header img {
+            width: 60px;
+            height: auto;
+        }
+        nav a {
+            color: white;
+            margin-left: 20px;
+            text-decoration: none;
+        }
+        .hero {
+            padding: 80px 20px;
+            text-align: center;
+            color: white;
+            background-image: linear-gradient(#0008, #0008), url("images/background.jpg");
+            background-size: cover;
+            background-position: center;
+        }
+        h1 {
+            font-size: 42px;
+            font-weight: 700;
+        }
+        .content {
+            max-width: 800px;
+            margin: 30px auto;
+            padding: 30px;
+            background-color: white;
+            border-radius: 12px;
+        }
+        .content img {
+            width: 100%;
+            border-radius: 8px;
+        }
+        button {
+            padding: 12px 24px;
+            background-color: #345b85;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-family: inherit;
+        }
+        footer {
+            padding: 20px;
+            background-color: #202830;
+            color: white;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <img src="images/logo.png" alt="Логотип">
+        <nav>
+            <a href="index.html">Главная</a>
+            <a href="about.html">О проекте</a>
+            <a href="pages/gallery.html">Галерея</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Мой веб-проект</h1>
+            <p>Учимся организовывать файлы сайта</p>
+        </section>
+
+        <section class="content">
+            <h2>Добро пожаловать!</h2>
+            <img src="images/banner.jpg" alt="Иллюстрация">
+            <p>Это мой первый structured веб-проект.</p>
+            <button id="action-button">Нажми меня</button>
+            <p id="message"></p>
+        </section>
+    </main>
+
+    <footer>
+        Учебный веб-проект
+    </footer>
+
+    <script>
+        const button = document.getElementById("action-button");
+        const message = document.getElementById("message");
+
+        button.addEventListener("click", function () {
+            message.textContent = "JavaScript успешно подключён!";
+        });
+    </script>
+</body>
+</html>
